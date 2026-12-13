@@ -34,9 +34,9 @@ jobs:
         run: npx ng build --configuration production --base-href "/${{ github.event.repository.name }}/"
 
       - name: Upload artifact
-    uses: actions/upload-pages-artifact@v3
-    with:
-      path: "dist/campus-ordering-system/browser"
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "dist/campus-ordering-system/browser"
 
   deploy:
     environment:
