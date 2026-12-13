@@ -36,7 +36,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: "dist/campus-ordering-system/browser"
+          path: "dist/Campus-Ordering-System/browser"
 
   deploy:
     environment:
